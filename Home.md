@@ -14,7 +14,7 @@ To show status:
 
 To change status:
 
-    /flight hextun true
+    /flight hextun true|false
 
 
 ## Configuring flightcommand-common.toml
